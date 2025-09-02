@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2B86EB16-47EC-8899-3196-23E164855B0B" name="Contrato">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 01:13:24 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_contrato" id="A2BC911D-212D-0C35-AF5D-5DF111C1A9D2">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 01:44:20 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>8</dataTypeSize>
+<ownDataTypeParameters>8,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_apoderado" id="878AA656-D947-A42F-B541-4C6D96D4F442">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 01:44:38 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_inicio" id="147AD042-837E-53EA-77A0-814DC53091D8">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 01:45:35 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_termino" id="B8FD701A-230E-A933-5410-208FDA15AAC2">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 01:45:53 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_financiamiento" id="2633808C-8412-FF6B-F982-B910A4A0F3CE">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 01:46:18 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_apoderado1" id="21C40362-E4BD-7AEF-04F6-8D825CD59F12">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 02:58:42 UTC</createdTime>
+<generatorID>029623A2-2283-CAC6-6C36-657E877B99E3</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<referedAttribute>B46F3CD0-6AE7-5886-B49F-920FDD8519EB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="CE74D686-D2C2-6C24-F897-E566E58A9508" name="Contrato PK">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 01:44:36 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>A2BC911D-212D-0C35-AF5D-5DF111C1A9D2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

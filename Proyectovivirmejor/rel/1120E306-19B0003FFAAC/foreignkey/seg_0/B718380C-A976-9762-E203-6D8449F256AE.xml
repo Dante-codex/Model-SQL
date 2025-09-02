@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B718380C-A976-9762-E203-6D8449F256AE" containerWithKeyObject="2FE45089-621D-04AF-389E-1E91BAAAC2A5" localFKIndex="08915FB9-EB9B-ABC7-272C-1BC00CF4863D" name="Medico_Personal_FK">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>873090DD-E73D-7EBC-D96B-13D0527C6EDC</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<referredTableLongName>Personal</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>D630BBA4-2590-1CCF-1B19-9909D7928592</referredTableID>
+<keyObject>DB589CD7-3124-4867-3522-F1870F62B566</keyObject>
+<referredKeyID>DB589CD7-3124-4867-3522-F1870F62B566</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_personal</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

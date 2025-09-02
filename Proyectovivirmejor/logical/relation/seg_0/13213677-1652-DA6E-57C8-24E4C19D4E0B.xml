@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="HABITACION_RESIDENTE" directorySegmentName="seg_0" id="13213677-1652-DA6E-57C8-24E4C19D4E0B">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:00:39 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<sourcePk>B85F88D2-6049-5903-1868-9094864F8D2B</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>2F6A26F2-0FD5-FAC3-CD36-F5E4A0C08455</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>79D9AFD6-296B-A4AF-814A-0413E6E9EF4B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

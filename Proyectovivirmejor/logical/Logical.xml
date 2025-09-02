@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="29A12343-6985-92C6-4BF6-593C2A85EDB3" mainViewID="90D60665-002A-6102-EF45-44B3C6FD51F1">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 00:01:49 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

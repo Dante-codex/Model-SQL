@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="A6459317-55F8-E406-9DB9-95F817DC2A4A" containerWithKeyObject="3093B6B7-1D9D-5454-078D-3AD60CF77B94" localFKIndex="C0C46C5B-7A8B-609F-9CF3-2FB541E40F16" name="Contrato_Apoderado_FK">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>029623A2-2283-CAC6-6C36-657E877B99E3</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<referredTableLongName>Apoderado</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E241D6EE-A909-9DAE-9A68-68E7BB33E6F7</referredTableID>
+<keyObject>01D5A1DA-E951-AF51-F277-6B788AE571AB</keyObject>
+<referredKeyID>01D5A1DA-E951-AF51-F277-6B788AE571AB</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_apoderado</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

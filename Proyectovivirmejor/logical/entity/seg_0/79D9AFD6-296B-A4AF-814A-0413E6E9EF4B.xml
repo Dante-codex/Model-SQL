@@ -1,0 +1,128 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="79D9AFD6-296B-A4AF-814A-0413E6E9EF4B" name="Residente">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 01:13:30 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_residente" id="9ACFE3C1-FCFC-9157-3633-B983F37F3082">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 01:46:58 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut" id="324542C0-568B-F38D-226C-39E1857F983D">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 01:47:16 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="BE23DDE0-D6F3-10DA-8953-9DE519CFCCC4">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 01:47:35 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="edad" id="B1CD1AAC-75F5-6547-A792-6905551220AE">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 01:48:02 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="autonomia" id="5C9D60AC-97C4-ECBC-112B-B7081938B147">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 01:48:23 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_habitacion" id="9A980844-6E8E-557A-8C1A-F1F741E4D6B1">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 01:48:48 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_habitacion1" id="73608936-791C-1F7B-4FD8-955BDF6492BA">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:00:39 UTC</createdTime>
+<generatorID>13213677-1652-DA6E-57C8-24E4C19D4E0B</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<referedAttribute>17E4BFC5-CF31-63F3-D0FC-95DCF96EF427</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="CA1487FA-7AE6-3246-EFF0-4084BEB6A5EE" name="Residente PK">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 01:47:14 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>9ACFE3C1-FCFC-9157-3633-B983F37F3082</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,38 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1BCEFABF-F7C5-4589-C5F1-BBBF68506E45" name="Cuidador">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>3A665C87-6B71-61A9-1162-587EE23EA46A</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_personal" id="CF965B4E-BBE4-6004-6079-C7793A1119BF">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>5E502009-6FE8-6CF7-7289-1108B9D50331</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2C44214B-EF1A-EF20-13A2-CAAB08D5A35B" name="Cuidador_PK">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>7F00CDBB-55C2-5FC0-3717-8BB83021A489</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CF965B4E-BBE4-6004-6079-C7793A1119BF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

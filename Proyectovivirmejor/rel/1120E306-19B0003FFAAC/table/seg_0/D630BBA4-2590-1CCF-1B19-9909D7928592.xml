@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D630BBA4-2590-1CCF-1B19-9909D7928592" name="Personal">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>19977960-811E-0BA4-A9C9-03FE171476E9</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_personal" id="23B62950-794E-F028-1ED6-8FCB5672927C">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>273C1435-F87B-100E-0417-5C9AA75D29F7</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rut" id="81B655C9-2837-9A96-D219-C747682F5DDA">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>5C8AE696-2FA0-F8CD-9102-813F137CEBBD</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="0808A7F1-D957-F62B-F97A-122478E2C509">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>71233EB3-BDD3-7EC7-CB88-02277756A4EA</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_ingreso" id="3E2C17DE-B534-819B-A1E4-FADEB6B45456">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>4018B078-370C-B89C-3789-7611A4276F01</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_residencia" id="BE8F7E72-0A65-C2DD-13AD-7409633EBA8F">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>9BCFADA4-54C1-B22F-4BA4-E13CA6767220</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Residencia_id_residencia" id="9F8D9F17-F89C-75EB-4760-A15C3F2F93F1">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>5D5E55B3-FA67-36DD-A203-CB0DE8EDDAC9</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="51C2E745-94C3-A413-BC3D-BCFDCA8AB1DE" referredColumn="ECD7A53D-2C9B-278B-7D77-C21F6B2306FE"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="DB589CD7-3124-4867-3522-F1870F62B566" name="Personal_PK">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>F189A625-8800-AAF9-2CBE-E90DE9226471</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="23B62950-794E-F028-1ED6-8FCB5672927C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EC22DEB8-65C4-58AA-62CD-D6D36D39CE77" name="Personal_Residencia_FK">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>F162A992-A605-FC37-5151-1CF428854A70</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9F8D9F17-F89C-75EB-4760-A15C3F2F93F1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

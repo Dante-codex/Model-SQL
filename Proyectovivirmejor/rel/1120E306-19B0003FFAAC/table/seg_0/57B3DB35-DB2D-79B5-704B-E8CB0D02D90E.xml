@@ -1,0 +1,152 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="57B3DB35-DB2D-79B5-704B-E8CB0D02D90E" name="Anexo">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>E514169A-B444-50C7-5F8E-CF71835A30D3</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_anexo" id="DBA8080D-4A0D-3479-60DE-7331D79151B5">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>3B5A3B80-5EA2-9DD4-BEF0-A0737FC232F5</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_contrato" id="FEECAC5D-29EB-1807-593C-13DE8370E6C8">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>0DFF1D22-ED22-6094-D818-CF77CB589260</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>8</dataTypeSize>
+<ownDataTypeParameters>8,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_residente" id="28F1781E-373B-970E-A347-4EF573D28FF4">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>298A8914-3D8D-695D-DDBD-D978F2CF2A0F</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_inicio_estadia" id="D5779856-7E6E-BF81-C1D6-B97D6947BA14">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>E207E9C9-AD7C-D2ED-C739-D2CB8F39926C</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_termino_estadia" id="7D23B68D-9634-749A-4528-93E11EA60738">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>3D05ACC6-1D70-0E75-2363-D8F172EF8406</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="observaciones" id="BB92051C-98D8-2BD4-E18C-8C3820729C8F">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>20C04B58-C1AB-006E-FA99-99FDC16FC948</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Contrato_id_contrato" id="BC026184-5DEC-34F8-251F-941544FF09D3">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>D140A0A7-FE4E-64D0-6A7B-F66713C81F0E</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>8</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E14053BC-2C0B-6FC6-D996-ABC41920D6B3" referredColumn="69AB966A-72FE-24E8-E990-18D14136D508"/>
+</associations>
+</Column>
+<Column name="Residente_id_residente" id="FF400B29-4ACF-90D2-33D0-E1C4C409CAD4">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>467FEE06-0927-544F-E5B0-92B770B65235</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7C0667BF-8AE2-FB18-5975-26FD643F1487" referredColumn="3CABA757-A684-708D-CC87-17383081F8BA"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="18652CBA-0B1E-A7D1-2090-A2C10E4766ED" name="Anexo_PK">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>E25AEA8F-28DE-BC72-A38F-468951C18DE5</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DBA8080D-4A0D-3479-60DE-7331D79151B5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9CA87A26-4632-6570-8D41-8AE076FA7E27" name="Anexo_Contrato_FK">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>7F888316-C9CD-5E3F-C3BE-13EDAEBB7FCD</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BC026184-5DEC-34F8-251F-941544FF09D3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="69EC31BC-8581-F523-4419-654F7C165F14" name="Anexo_Residente_FK">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:15:57 UTC</createdTime>
+<generatorID>6344095B-815F-3397-AD6C-D6C20B84BA86</generatorID>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FF400B29-4ACF-90D2-33D0-E1C4C409CAD4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

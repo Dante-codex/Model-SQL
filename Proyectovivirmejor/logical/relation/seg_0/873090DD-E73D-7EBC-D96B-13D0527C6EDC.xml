@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="PERSONAL_MEDICO" directorySegmentName="seg_0" id="873090DD-E73D-7EBC-D96B-13D0527C6EDC">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 03:01:47 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<sourcePk>F189A625-8800-AAF9-2CBE-E90DE9226471</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>19977960-811E-0BA4-A9C9-03FE171476E9</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>065A444F-EA16-D6DD-5C48-5D29146EAB5D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

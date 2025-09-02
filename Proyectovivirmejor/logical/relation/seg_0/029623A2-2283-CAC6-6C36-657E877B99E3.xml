@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="APODERADO_CONTRATO" directorySegmentName="seg_0" id="029623A2-2283-CAC6-6C36-657E877B99E3">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 02:58:42 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<engineerTo>
+<item key="1120E306-0C72-0F17-EF77-19B0003FFAAC" value="true"/>
+</engineerTo>
+<sourcePk>4589AAA9-8DEA-705A-98AD-58848127A2E8</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>47D713A8-3FE7-586C-87B6-4BF3267665F0</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>2B86EB16-47EC-8899-3196-23E164855B0B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

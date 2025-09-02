@@ -1,0 +1,5 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.logical.LogicalDesign>
+   <object objectType="main_view" objectID="90D60665-002A-6102-EF45-44B3C6FD51F1" name="Logical" visible="true"/>
+   <object objectType="sub_view" objectID="39FCAFDF-F5CC-1DD1-CFAD-C4642D37CABF" name="Logical - SubView_1" visible="false"/>
+</oracle.dbtools.crest.model.design.logical.LogicalDesign>

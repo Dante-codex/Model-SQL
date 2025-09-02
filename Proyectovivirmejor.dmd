@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Proyectovivirmejor" id="B07A38FE-D71B-1218-F1FC-DDA3BB646AD7" version="3.5">
+<createdBy>loxod</createdBy>
+<createdTime>2025-09-02 00:01:49 UTC</createdTime>
+<ownerDesignName>Proyectovivirmejor</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>B07A38FE-D71B-1218-F1FC-DDA3BB646AD7</designId>
+</OSDM_Design>

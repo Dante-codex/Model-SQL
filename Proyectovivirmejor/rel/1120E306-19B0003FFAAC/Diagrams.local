@@ -1,0 +1,5 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.relational.RelationalDesign>
+   <object objectType="main_view" objectID="74CEA43C-EA9B-B8F6-3375-348F318B0FAF" name="VivirMejor_Model" visible="true"/>
+   <object objectType="sub_view" objectID="2F3B2085-71F5-9E92-1AAF-C22EBD7E73BC" name="From_LM_Logical - SubView_1" visible="false"/>
+</oracle.dbtools.crest.model.design.relational.RelationalDesign>
